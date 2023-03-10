@@ -74,3 +74,6 @@ Obrazloženje  | Student koji je upisan na kolegij "Programsko inženjerstvo" po
 Način provjere | Nastavnik će unijeti studenta te on mora biti unesen i pohranjen u bazu podataka.
 Prioriteti [1-5]  | 1
 Izvor/Porijeklo| Specifikacija korisničkih zahtjeva 
+
+## 3.1. Dinamika realizacije zahtjeva
+U inicijalnoj verziji softvera neće biti realizirani svih zahtjevi već samo Funkcionalni zahtjev - 1 (Softversko rješenje će dozvoliti pristup samo ovlaštenim osobama, nastavnicima kolegija "Programsko inženjerstvo".), Funkcionalni zahtjev - 2 (Softversko rješenje će imati funkciju unošenja bodova za svakog pojedinog studenta.), Funkcionalni zahtjev - 4 (Softversko rješenje će imati funkciju unosa ocjene od strane nastavnika.) te Funkcionalni zahtjev - 7 (Softversko rješenje će imati mogućnost unosa studenta u sustav.).
